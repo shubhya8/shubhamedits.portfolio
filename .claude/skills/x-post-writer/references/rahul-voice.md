@@ -1,6 +1,6 @@
 # Voice profile: @Rahul_J_Mathur (saved baseline)
 
-Baseline built 2026-12-03 from his public posts visible on the web. A fresh Grok Bot pull overrides this file when the two disagree.
+Baseline built 2026-12-03 from ~20 of his public posts found via web search (2025–2026). A fresh Grok Bot pull overrides this file when the two disagree.
 
 **Who he is (context, don't imitate the persona):** Rahul Mathur, pre-seed investor at DeVC, previously founder of Verak (YC, Sequoia, Lightspeed; acquired by InsuranceDekho). Writes about Indian startups, venture, AI's effect on Indian businesses, markets, books, and occasionally personal life. Runs the "Indian Founder's Field Guide" Substack and "Breakdown" videos on YouTube.
 
@@ -35,6 +35,14 @@ Baseline built 2026-12-03 from his public posts visible on the web. A fresh Grok
 7. **Honest caveat / self-own.** Follow-up posts admitting he breaks his own rules ("I've done 20 flights this half and surely violated all of the above 😆, I'll still have biryani"). Signals he's human, not a guru. Pre-empts "not my usual type of post, but…" when off-topic.
 
 8. **Signal boost.** Sharing a useful free resource from someone in his network with one concrete reason to click.
+
+9. **Underdog vindication.** "<Company> just did <milestone with ₹ numbers> — it was widely dismissed as '<the snarky label people used>' when <origin moment>." Then the numbers that prove the doubters wrong, then a bold comparison ("a real shot at becoming the Indian <global brand>").
+
+10. **Named "moment" analogy.** "The '<A> to <B>' shift is here courtesy <cause>. This is the '<X> moment' (similar to the <well-known shift> in <year>)", then what every company will now invest in.
+
+11. **Milestone announcement, humble-brag done right.** "Delighted to share <milestone> — this one is special because <surprising personal reason> 😇", then a quick list of everything they did to earn it, then thanks.
+
+12. **Person spotlight.** Praises a specific operator/founder with a striking stat ("screened 28k+ companies in 2 yrs") or a long history ("been in touch for 6 yrs, since their first hires"), plus 2–3 trait words ("customer backwards, tech obsessed").
 
 ## Craft notes
 
